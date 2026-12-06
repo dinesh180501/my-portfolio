@@ -13,9 +13,10 @@ h1,h2,.big{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;letter-spa
 nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;gap:22px;align-items:center;padding:14px 4vw;background:linear-gradient(var(--bg),transparent);overflow-x:auto;white-space:nowrap}
 nav b{font-family:'Bebas Neue',Impact;font-size:26px;color:var(--red);letter-spacing:.08em;font-weight:400}
 nav a{color:var(--mute);text-decoration:none;font-size:14px;font-weight:600}nav a:hover{color:var(--ink)}
-.hero{min-height:82vh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 4vw 8vh;margin-top:-56px;background:radial-gradient(ellipse at 80% 20%,rgba(229,9,20,.35),transparent 55%),radial-gradient(ellipse at 10% 90%,rgba(60,40,140,.3),transparent 50%),var(--bg)}
+.hero{min-height:82vh;display:flex;flex-direction:column;justify-content:flex-end;padding:48px 4vw 8vh;margin-top:-6px;background:radial-gradient(ellipse at 80% 20%,rgba(229,9,20,.35),transparent 55%),radial-gradient(ellipse at 10% 90%,rgba(60,40,140,.3),transparent 50%),var(--bg)}
 .tag{color:var(--red);font-weight:800;letter-spacing:.3em;font-size:12px;margin-bottom:8px}
 .big{font-size:clamp(56px,14vw,168px);line-height:.9}
+.hero .big{font-size:clamp(26px,8vw,110px);white-space:nowrap;line-height:1}
 .meta{margin:18px 0 12px;color:var(--mute);font-size:14px;display:flex;gap:14px;flex-wrap:wrap}.meta span:first-child{color:#46d369;font-weight:800}
 .hero p{max-width:620px;color:#d6d3dc}
 .btns{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
