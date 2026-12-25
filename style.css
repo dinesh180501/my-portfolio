@@ -6,8 +6,8 @@ h1,h2,.big{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;letter-spa
 #gate{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:24px;transition:opacity .5s}
 #gate.hide{opacity:0;pointer-events:none}
 #gate h2{font-size:clamp(34px,6vw,56px)}
-.profiles{display:flex;gap:18px;flex-wrap:wrap;justify-content:center}
-.prof{background:none;border:0;color:var(--mute);font:inherit;cursor:pointer;width:118px;text-align:center}
+.profiles{display:flex;gap:clamp(8px,2vw,18px);flex-wrap:nowrap;justify-content:center;align-items:flex-start;width:100%;max-width:560px}
+.prof{background:none;border:0;color:var(--mute);font:inherit;cursor:pointer;flex:1 1 0;min-width:0;max-width:118px;text-align:center;font-size:clamp(11px,3vw,16px);line-height:1.25}
 .prof i svg{width:100%;height:100%;display:block}.prof i{overflow:hidden;display:block;width:100%;aspect-ratio:1;border-radius:8px;margin-bottom:10px;border:3px solid transparent;transition:.2s}
 .prof:hover,.prof:focus-visible{color:var(--ink);outline:0}.prof:hover i,.prof:focus-visible i{border-color:var(--ink);transform:scale(1.06)}
 nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;gap:22px;align-items:center;padding:14px 4vw;background:linear-gradient(var(--bg),transparent);overflow-x:auto;white-space:nowrap}
